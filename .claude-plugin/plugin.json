@@ -1,0 +1,5 @@
+{
+  "name": "temp-email",
+  "description": "Manage temporary email addresses and messages using the chat-tempmail.com API. Create disposable emails, check inbox, read messages, and configure webhooks.",
+  "version": "1.0.0"
+}

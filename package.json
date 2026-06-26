@@ -1,0 +1,31 @@
+{
+  "name": "temp-email-skill",
+  "version": "1.0.0",
+  "description": "Agent skill for managing temporary email addresses and messages with chat-tempmail.com.",
+  "keywords": [
+    "temporary-email",
+    "temp-mail",
+    "skill",
+    "cursor",
+    "claude-code",
+    "codex",
+    "openclaw"
+  ],
+  "homepage": "https://github.com/Selenium39/temp-email-skill#readme",
+  "bugs": {
+    "url": "https://github.com/Selenium39/temp-email-skill/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Selenium39/temp-email-skill.git"
+  },
+  "license": "MIT",
+  "files": [
+    ".claude-plugin/",
+    "skills/",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

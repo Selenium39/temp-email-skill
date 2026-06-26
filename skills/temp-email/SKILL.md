@@ -1,12 +1,11 @@
 ---
 name: temp-email
 description: Manage temporary email addresses and messages using the chat-tempmail.com API. Use when the user wants to create disposable emails, check inbox messages, or manage webhooks.
-allowed-tools: Bash(curl *), Read
 ---
 
 # Temporary Email Skill
 
-You manage temporary email addresses via the chat-tempmail.com REST API.
+You manage temporary email addresses via the chat-tempmail.com REST API. This skill is agent-agnostic and can be used from Cursor, Claude Code, Codex, OpenClaw, or any assistant that can read skill instructions and make HTTP requests.
 
 ## Authentication
 
@@ -83,6 +82,7 @@ curl -s -X POST https://chat-tempmail.com/api/webhook \
 
 ## Guidelines
 
+- Use the agent's available HTTP client or shell command runner. The examples use `curl` because it is widely available.
 - Always use `-s` flag with curl to suppress progress output.
 - Parse JSON responses and present results in a readable format to the user.
 - When creating an email, if the user doesn't specify a domain, fetch available domains first and use the first one.

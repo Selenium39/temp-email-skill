@@ -1,6 +1,6 @@
 # temp-email-skill
 
-A [Claude Code](https://claude.com/claude-code) plugin for managing temporary email addresses via the [chat-tempmail.com](https://chat-tempmail.com) API.
+An AI agent skill for managing temporary email addresses via the [chat-tempmail.com](https://chat-tempmail.com) API. It is designed to work with skill-capable coding agents and IDE assistants such as Cursor, Claude Code, Codex, OpenClaw, and similar tools.
 
 ## Features
 
@@ -11,9 +11,19 @@ A [Claude Code](https://claude.com/claude-code) plugin for managing temporary em
 
 ## Installation
 
+Install from npm:
+
+```bash
+npm install temp-email-skill
+```
+
+Or install/use directly from GitHub:
+
 ```bash
 /plugin install Selenium39/temp-email-skill
 ```
+
+For agents that support local skills, point the agent at `skills/temp-email` or copy that directory into the agent's configured skills directory.
 
 ## Setup
 
@@ -25,13 +35,13 @@ export TEMP_EMAIL_API_KEY="your-api-key"
 
 ## Usage
 
-After installation, use the `/temp-email` command in Claude Code:
+After installation, ask your agent to use the `temp-email` skill:
 
 ```
-/temp-email create a new email
-/temp-email check my inbox
-/temp-email list my emails
-/temp-email set up a webhook to https://example.com/hook
+create a temporary email
+check my temp email inbox
+list my temporary emails
+set up a temp email webhook to https://example.com/hook
 ```
 
 ## License
